@@ -1,1 +1,3 @@
-https://colab.research.google.com/drive/1dnuUWObNZCpIXmnIC6G0USPcbO-lwYry
+- 각자 준비한 자료에  PCA를 적용해서 분석을 수행
+- 원본 : https://colab.research.google.com/drive/1dnuUWObNZCpIXmnIC6G0USPcbO-lwYry
+- github 업로드
